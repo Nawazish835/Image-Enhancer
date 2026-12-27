@@ -1,0 +1,14 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The Next.js app lives in a subfolder. `command` runs from `base`, and
+# `publish` is relative to it (image_enhancer/.next).
+[build]
+  base = "image_enhancer"
+  command = "npm run build"
+  publish = ".next"
+
+# Netlify's Next.js runtime, which serves the pages and /api routes. It is
+# normally added by auto-detection, but builds started from the repository root
+# don't find the app in its subfolder. Left unpinned so Netlify keeps it current.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
